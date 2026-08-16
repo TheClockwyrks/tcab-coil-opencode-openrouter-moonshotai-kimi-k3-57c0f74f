@@ -13,3 +13,6 @@ playwright-report/
 
 # Logs.
 *.log
+
+# Validation scratch screenshots.
+tools/shots/
